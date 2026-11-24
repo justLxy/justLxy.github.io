@@ -42,6 +42,7 @@
         <nav class="hnav__pill liquid-glass">
           <a href="#about" data-en="About" data-zh="关于">About</a>
           <a href="#education" data-en="Education" data-zh="教育">Education</a>
+          <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
           <a href="#contact" data-en="Contact" data-zh="联系">Contact</a>
           <button class="hnav__lang" id="langToggle" aria-label="Switch language">
             <span class="is-active" data-lang="en">EN</span>
@@ -71,18 +72,18 @@
         </h1>
 
         <p class="hero__sub"
-           data-en="Born in China, shaped by Toronto and New York. I work on the algorithms behind large language models — but what moves me is building AI that understands people and actually helps. I'm as drawn to a novel or a gallery as I am to code."
-           data-zh="生于中国，被多伦多与纽约慢慢塑形。我做大语言模型背后的算法——但真正打动我的，是让人工智能读懂人、真正帮到人。一本小说、一间美术馆，对我的吸引力不亚于一行代码。">
-          Born in China, shaped by Toronto and New York. I work on the algorithms behind large language models — but what moves me is building AI that understands people and actually helps. I'm as drawn to a novel or a gallery as I am to code.
+           data-en="From China to Toronto, and now at Columbia in New York, working on large language models and algorithms. I like finding structure in math and code — and just as much, novels, galleries, and technology built around real people."
+           data-zh="从中国到多伦多，如今在纽约哥伦比亚大学研究大语言模型与算法。习惯在代码与公式里琢磨规律，也同样喜欢小说、美术馆，以及真正贴近人的技术。">
+          From China to Toronto, and now at Columbia in New York, working on large language models and algorithms. I like finding structure in math and code — and just as much, novels, galleries, and technology built around real people.
         </p>
 
         <div class="hero__actions">
           <a class="btn-white" href="mailto:xuanyi.lyu@columbia.edu" data-en="Say Hello" data-zh="打个招呼">Say Hello</a>
-          <a class="btn-ghost liquid-glass" href="Resume.pdf" download
-             aria-label="Download résumé">
+          <button type="button" class="btn-ghost liquid-glass" data-resume-trigger
+                  aria-label="Download résumé">
             <svg class="btn-ghost__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
             <span data-en="Download Résumé" data-zh="下载简历">Download Résumé</span>
-          </a>
+          </button>
         </div>
 
         <div class="hero__switch" id="switch">
@@ -111,6 +112,7 @@
       <nav class="hmenu__panel">
         <a href="#about" data-en="About" data-zh="关于">About</a>
         <a href="#education" data-en="Education" data-zh="教育">Education</a>
+        <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
         <a href="#contact" data-en="Contact" data-zh="联系">Contact</a>
         <button class="hmenu__lang" id="langToggleMobile">
           <span class="is-active" data-lang="en">EN</span>
@@ -118,7 +120,7 @@
           <span data-lang="zh">中</span>
         </button>
         <a class="btn-white hmenu__cta" href="mailto:xuanyi.lyu@columbia.edu" data-en="Get in Touch" data-zh="联系我">Get in Touch</a>
-        <a class="hmenu__resume" href="Resume.pdf" download data-en="Download Résumé" data-zh="下载简历">Download Résumé</a>
+        <button type="button" class="hmenu__resume" data-resume-trigger data-en="Download Résumé" data-zh="下载简历">Download Résumé</button>
       </nav>
     </div>
   </section>
@@ -128,22 +130,21 @@
     <div class="about__label" data-en="/ 01 — ABOUT" data-zh="/ 01 — 关于">/ 01 — ABOUT</div>
     <div class="about__grid">
       <h2 class="about__head">
-        <span data-en="a person," data-zh="先是一个人，">a person,</span>
-        <em data-en="first" data-zh="然后才是">first</em>
-        <span data-en="— then the code" data-zh="一行代码">— then the code</span>
+        <span data-en="fond of " data-zh="偏爱">fond of </span><em data-en="order," data-zh="秩序，">order,</em><br />
+        <span data-en="drawn to " data-zh="也迷恋">drawn to </span><em data-en="stories" data-zh="故事">stories</em>
       </h2>
       <div class="about__body">
-        <p data-en="I grew up in China and moved to Toronto at eighteen, then to New York for grad school. Three countries, two languages. It's given me a way of seeing things from slightly outside, like I'm always translating something in my head."
-           data-zh="我在中国长大，十八岁去了多伦多，后来来纽约读研。三个国家，两种语言。这让我习惯了从稍微外面一点的角度看事情，好像脑子里总在翻译什么。">
-          I grew up in China and moved to Toronto at eighteen, then to New York for grad school. Three countries, two languages. It's given me a way of seeing things from slightly outside, like I'm always translating something in my head.
+        <p data-en="I grew up in China, spent four years in Toronto for college, and later moved to New York for grad school. Living across three cities and two languages taught me to listen first and look at things from more than one angle."
+           data-zh="我在中国长大，十八岁去多伦多读了四年书，后来到纽约念研究生。换过三座城市、两种语言，慢慢学会在人群里先安静地看一会儿，也习惯了从不止一种视角去打量世界。">
+          I grew up in China, spent four years in Toronto for college, and later moved to New York for grad school. Living across three cities and two languages taught me to listen first and look at things from more than one angle.
         </p>
-        <p data-en="I study computer science and statistics, but I'm not sure I fit the mold. I'm quiet, a bit shy, and I stumble over words more often than I'd like. I read novels when I'm supposed to be coding. I spend hours in museums. And I think understanding what people feel matters just as much as understanding algorithms."
-           data-zh="我学计算机和统计，但不确定自己是不是那块料。我安静、有点害羞，说话经常词不达意。本该写代码的时候我在读小说。我在博物馆一待就是几小时。而且我觉得理解人的感受，和理解算法一样重要。">
-          I study computer science and statistics, but I'm not sure I fit the mold. I'm quiet, a bit shy, and I stumble over words more often than I'd like. I read novels when I'm supposed to be coding. I spend hours in museums. And I think understanding what people feel matters just as much as understanding algorithms.
+        <p data-en="Most days I work with math, statistics, and large language models, yet I'm just as drawn to novels and museum galleries. I'm naturally quiet and rarely the loudest person in the room, happiest when I have space to sit with something slowly — whether that's tracing the edge case of an algorithm or lingering in front of a painting."
+           data-zh="平时打交道最多的是数学公式、统计模型和大语言模型，但我也同样着迷于小说与美术馆。我性格偏安静，不太擅长在喧闹里成为焦点，却很享受一个人慢慢琢磨事情的时刻——无论是推敲一段算法的边界，还是在展厅的画前站上半天。">
+          Most days I work with math, statistics, and large language models, yet I'm just as drawn to novels and museum galleries. I'm naturally quiet and rarely the loudest person in the room, happiest when I have space to sit with something slowly — whether that's tracing the edge case of an algorithm or lingering in front of a painting.
         </p>
-        <p data-en="What draws me to AI is this question: can a system really understand someone? Outside of that, you'll find me at a murder mystery game trying to piece together clues, deep in a round of TFT, or on a badminton court. I'm full of contradictions. Introverted but drawn to stories about people. Self-doubting but still trying to figure things out."
-           data-zh="人工智能吸引我的是这个问题：一个系统能真的理解一个人吗？在此之外，你会看到我在剧本杀里拼凑线索，在金铲铲的某一局里，或者在羽毛球场上。我是个矛盾体。内向却被关于人的故事吸引。自我怀疑却还在试图弄明白些什么。">
-          What draws me to AI is this question: can a system really understand someone? Outside of that, you'll find me at a murder mystery game trying to piece together clues, deep in a round of TFT, or on a badminton court. I'm full of contradictions. Introverted but drawn to stories about people. Self-doubting but still trying to figure things out.
+        <p data-en="That's also what pulls me toward AI: not just making models sharper on paper, but seeing how they behave around real people and real tasks. Outside of research, you'll usually find me on a badminton court, piecing together clues in a murder mystery game, or spending an evening in TFT or Minecraft — I've always enjoyed taking scattered pieces, finding the structure underneath, and watching them come together."
+           data-zh="也正因为这样，人工智能最吸引我的从来不只是“更聪明”，而是它能不能真正贴近人的语境与处境。研究之外，我常在羽毛球场上出汗，在剧本杀里顺着线索还原故事，或者在《金铲铲》与《我的世界》里度过夜晚——大概从以前到现在，我都喜欢把散落的碎片搭成完整的结构，再看着它运转起来。">
+          That's also what pulls me toward AI: not just making models sharper on paper, but seeing how they behave around real people and real tasks. Outside of research, you'll usually find me on a badminton court, piecing together clues in a murder mystery game, or spending an evening in TFT or Minecraft — I've always enjoyed taking scattered pieces, finding the structure underneath, and watching them come together.
         </p>
       </div>
     </div>
@@ -204,6 +205,95 @@
     </article>
   </section>
 
+  <!-- ===================== PUBLICATIONS ===================== -->
+  <section class="pub" id="publications">
+    <div class="pub__label" data-en="/ 03 — PUBLICATIONS" data-zh="/ 03 — 论文发表">/ 03 — PUBLICATIONS</div>
+
+    <div class="pub__list">
+      <!-- Paper 1: Columbia University -->
+      <article class="pub__item">
+        <div class="pub__meta">
+          <span class="pub__num">01</span>
+          <span class="pub__date" data-en="NOV 2026" data-zh="2026 年 11 月">NOV 2026</span>
+          <span class="pub__affil" data-en="Columbia University" data-zh="哥伦比亚大学">Columbia University</span>
+        </div>
+        <div class="pub__body">
+          <h3 class="pub__title">
+            <a href="https://arxiv.org/abs/2611.29651" target="_blank" rel="noopener"
+               data-en="Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training"
+               data-zh="哪些漏洞会被发现？在强化学习训练前预测大语言模型评判器的奖励破解">
+              Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training
+            </a>
+          </h3>
+          <p class="pub__authors">
+            <span class="pub__me">Xuanyi Lyu</span>, Yuezhou Zhao, Qing Qin
+          </p>
+          <p class="pub__venue"
+             data-en="arXiv Preprint · cs.CL, cs.AI, cs.LG"
+             data-zh="arXiv 预印本 · cs.CL, cs.AI, cs.LG">
+            arXiv Preprint · cs.CL, cs.AI, cs.LG
+          </p>
+          <p class="pub__desc"
+             data-en="A policy trained against an LLM judge can learn to exploit its loopholes. Static probes reveal what degenerate outputs a judge accepts, yet fail to predict which flaw a policy will actually find. We show that exposure — the product of the starting policy's pattern propensity and the judge's false-positive rate — predicts before GRPO training which loophole gets exploited first and when it emerges, across 36 GRPO runs with seven judges."
+             data-zh="以大语言模型作为评判器进行强化学习训练时，策略模型往往会学会利用其中的漏洞。静态探测虽能揭示评判器会放行哪些异常输出，却无法预测模型在实际训练中究竟会找到哪一处缺陷。本文提出“暴露度”指标（即初始策略生成特定模式的倾向与评判器误报率之积），并在涵盖 7 个评判器的 36 组 GRPO 实验中证明：在训练开始前审计暴露度，即可准确预测最先被利用的漏洞及其出现时机。">
+            A policy trained against an LLM judge can learn to exploit its loopholes. Static probes reveal what degenerate outputs a judge accepts, yet fail to predict which flaw a policy will actually find. We show that exposure — the product of the starting policy's pattern propensity and the judge's false-positive rate — predicts before GRPO training which loophole gets exploited first and when it emerges, across 36 GRPO runs with seven judges.
+          </p>
+          <div class="pub__links">
+            <a class="pub__link" href="https://arxiv.org/abs/2611.29651" target="_blank" rel="noopener">
+              <span>arXiv:2611.29651</span>
+              <svg class="pub__link-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="pub__link" href="https://arxiv.org/pdf/2611.29651" target="_blank" rel="noopener">
+              <span>PDF</span>
+              <svg class="pub__link-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="pub__link" href="https://github.com/justLxy/which-loopholes-get-found" target="_blank" rel="noopener">
+              <span data-en="Code" data-zh="代码">Code</span>
+              <svg class="pub__link-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Paper 2: HKUST Summer Research -->
+      <article class="pub__item">
+        <div class="pub__meta">
+          <span class="pub__num">02</span>
+          <span class="pub__date" data-en="APR 2026" data-zh="2026 年 4 月">APR 2026</span>
+          <span class="pub__affil" data-en="HKUST Summer Research" data-zh="香港科技大学暑期科研">HKUST Summer Research</span>
+        </div>
+        <div class="pub__body">
+          <h3 class="pub__title">
+            <a href="https://doi.org/10.22492/issn.2760-5698.2026.10" target="_blank" rel="noopener"
+               data-en="Toward a Unified Art ID: Reviewing International Standards for Art Identification and Provenance Management in the New Digital Age"
+               data-zh="迈向统一的艺术品标识体系：新数字时代艺术品识别与溯源管理国际标准综述">
+              Toward a Unified Art ID: Reviewing International Standards for Art Identification and Provenance Management in the New Digital Age
+            </a>
+          </h3>
+          <p class="pub__authors">
+            Daniel Chun, <span class="pub__me">Xuanyi Lyu</span>, Karen Gao, Zara Warne
+          </p>
+          <p class="pub__venue"
+             data-en="The Southeast Asian Conference on Arts &amp; Humanities 2026 Official Conference Proceedings (SEACAH 2026 · IAFOR), pp. 143–155"
+             data-zh="2026 东南亚艺术与人文会议官方论文集 (SEACAH 2026 · IAFOR)，pp. 143–155">
+            The Southeast Asian Conference on Arts &amp; Humanities 2026 Official Conference Proceedings (SEACAH 2026 · IAFOR), pp. 143–155
+          </p>
+          <p class="pub__desc"
+             data-en="Developed during summer research at HKUST. Addressing misinformation and authenticity challenges in the generative AI era, this paper presents a comparative review of six international frameworks for art identification and provenance management — C2PA, AIS, IIIF, LOD, Linked.art, and DOI — and outlines design considerations toward a unified global standard."
+             data-zh="完成于香港科技大学暑期科研期间。针对生成式人工智能时代下的信息失真与数字内容真实性挑战，本文系统对比了艺术品识别与溯源管理领域的六大国际标准与倡议——C2PA、AIS、IIIF、LOD、Linked.art 与 DOI，评估各自在内容认证、元数据互操作及防盗版等方面的优势与局限，并探讨构建全球统一艺术品标识框架的设计方向。">
+            Developed during summer research at HKUST. Addressing misinformation and authenticity challenges in the generative AI era, this paper presents a comparative review of six international frameworks for art identification and provenance management — C2PA, AIS, IIIF, LOD, Linked.art, and DOI — and outlines design considerations toward a unified global standard.
+          </p>
+          <div class="pub__links">
+            <a class="pub__link" href="https://doi.org/10.22492/issn.2760-5698.2026.10" target="_blank" rel="noopener">
+              <span>DOI · 10.22492/issn.2760-5698.2026.10</span>
+              <svg class="pub__link-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- ===================== FOOTER / CONTACT ===================== -->
   <footer class="footer" id="contact">
     <div class="footer__line"></div>
@@ -219,6 +309,38 @@
       </div>
     </div>
   </footer>
+
+  <!-- ===================== RESUME UNLOCK MODAL ===================== -->
+  <div class="rmodal" id="resumeModal" hidden>
+    <div class="rmodal__backdrop" data-resume-close></div>
+    <div class="rmodal__card" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <button type="button" class="rmodal__close" data-resume-close aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+      <div class="rmodal__eyebrow" data-en="PRIVACY GATE" data-zh="隐私验证">PRIVACY GATE</div>
+      <h2 class="rmodal__title" id="resumeModalTitle" data-en="Verify to Download" data-zh="验证后下载简历">Verify to Download</h2>
+      <p class="rmodal__desc"
+         data-en="To protect personal privacy, please enter my real Chinese name to unlock and download my résumé. English names are not accepted."
+         data-zh="为保护个人隐私，请输入我的真实中文姓名以解锁下载简历（英文名无效）。">
+        To protect personal privacy, please enter my real Chinese name to unlock and download my résumé. English names are not accepted.
+      </p>
+      <form class="rmodal__form" id="resumeForm" novalidate>
+        <input class="rmodal__input" id="resumeInput" type="text"
+               autocomplete="off" autocapitalize="none" spellcheck="false"
+               placeholder="Enter Chinese name"
+               data-placeholder-en="Enter Chinese name"
+               data-placeholder-zh="输入真实中文姓名" />
+        <p class="rmodal__error" id="resumeError" role="alert" aria-live="polite"></p>
+        <div class="rmodal__actions">
+          <button type="submit" class="btn-white rmodal__submit" id="resumeSubmit"
+                  data-en="Unlock &amp; Download" data-zh="验证并下载">Unlock &amp; Download</button>
+        </div>
+      </form>
+      <p class="rmodal__note">
+        <span data-en="Don't know it yet? Request via " data-zh="如果不确定，欢迎通过 ">Don't know it yet? Request via </span><a href="mailto:xuanyi.lyu@columbia.edu?subject=Resume%20Request">xuanyi.lyu@columbia.edu</a><span data-en="." data-zh=" 联系索取。">.</span>
+      </p>
+    </div>
+  </div>
 
   <script src="js/main.js"></script>
 </body>
