@@ -140,9 +140,9 @@
            data-zh="我目前在哥伦比亚大学攻读计算机科学理学硕士学位；此前于多伦多大学获得荣誉理学学士学位，双主修计算机科学与统计学，辅修经济学。从中国、多伦多到纽约，跨越不同城市与学科的求学经历，让我习惯结合算法、统计推断与激励视角，在复杂系统中审慎地寻找清晰的结构。">
           I am an M.S. student in Computer Science at Columbia University, after earning an Honours B.Sc. from the University of Toronto with a double major in Computer Science and Statistics and a minor in Economics. Moving across China, Toronto, and New York, as well as across disciplines, shaped how I approach machine learning: combining algorithmic thinking, statistical reasoning, and an eye for how incentives govern complex systems.
         </p>
-        <p data-en="I am broadly interested in large language models, with a particular focus on empirical and statistical approaches to understanding how training data, post-training recipes, and evaluation schemes shape model behavior. My recent work follows this thread from multiple angles, from examining how knowledge distillation shapes output diversity across model families to analyzing reward-hacking dynamics with model-based verifiers in reinforcement learning."
-           data-zh="我对大语言模型的各个方向都抱有浓厚兴趣，尤其着迷于以受控实验与实证方法理解模型内部的运行机制，探究训练数据、后训练过程与评测体系究竟如何塑造模型的行为。近期的研究围绕这一脉络展开：一方面探索知识蒸馏如何影响跨模型家族的输出多样性，另一方面研究强化学习中模型评判器的奖励破解机制与事前风险分析。">
-          I am broadly interested in large language models, with a particular focus on empirical and statistical approaches to understanding how training data, post-training recipes, and evaluation schemes shape model behavior. My recent work follows this thread from multiple angles, from examining how knowledge distillation shapes output diversity across model families to analyzing reward-hacking dynamics with model-based verifiers in reinforcement learning.
+        <p data-en="I am broadly interested in large language models, with a particular focus on empirical and statistical approaches to understanding how training data, post-training recipes, and evaluation schemes shape model behavior. My recent work follows this thread through controlled experiments and quantitative analysis, including studying reward-hacking dynamics with model-based verifiers in reinforcement learning."
+           data-zh="我对大语言模型的各个方向都抱有浓厚兴趣，尤其着迷于以受控实验与实证方法理解模型内部的运行机制，探究训练数据、后训练过程与评测体系究竟如何塑造模型的行为。近期的研究围绕这一脉络展开，例如探索强化学习中模型评判器的奖励破解机制与事前风险分析。">
+          I am broadly interested in large language models, with a particular focus on empirical and statistical approaches to understanding how training data, post-training recipes, and evaluation schemes shape model behavior. My recent work follows this thread through controlled experiments and quantitative analysis, including studying reward-hacking dynamics with model-based verifiers in reinforcement learning.
         </p>
         <p data-en="Beyond the models themselves, I care deeply about where AI meets real people and cultural expression, a perspective reflected in my summer research at HKUST on art identification and provenance standards in the generative AI era. Outside of research, I spend time with novels, art galleries, and badminton. To me, rigor and sensibility are not opposites: whether isolating a subtle signal in an experiment or lingering in front of a canvas, I am drawn to the quiet structure and human stories beneath the surface. Feel free to reach out for research discussions or collaborations."
            data-zh="除了模型本身，我也同样关心人工智能与真实世界、乃至人类文化表达的交汇，并曾在香港科技大学暑期科研中参与生成式 AI 时代艺术品标识与溯源标准的综述研究。学术之外，我喜欢小说、美术馆，也常在羽毛球场上放空。对我而言，理性与审美从来不是对立的两端：无论是在统计曲线里捕捉微小的信号，还是在文学与画作前停留片刻，真正吸引我的，始终是那些藏在表象之下的秩序与叙事。欢迎随时通过邮件交流研究或探讨合作。">
@@ -218,46 +218,10 @@
     <div class="pub__label" data-en="/ 03 — PUBLICATIONS" data-zh="/ 03 — 论文发表">/ 03 — PUBLICATIONS</div>
 
     <div class="pub__list">
-      <!-- Paper 1: Anonymized Manuscript (Distillation & Homogenization) -->
+      <!-- Paper 1: Columbia University (Public arXiv Preprint) -->
       <article class="pub__item">
         <div class="pub__meta">
           <span class="pub__num">01</span>
-          <span class="pub__date" data-en="2026" data-zh="2026 年">2026</span>
-          <span class="pub__affil" data-en="Columbia University" data-zh="哥伦比亚大学">Columbia University</span>
-        </div>
-        <div class="pub__body">
-          <h3 class="pub__title"
-              data-en="Distillation and Output Homogenization Across Language Model Families"
-              data-zh="知识蒸馏与跨大语言模型家族的输出同质化研究">
-            Distillation and Output Homogenization Across Language Model Families
-          </h3>
-          <p class="pub__authors">
-            <span class="pub__me">Xuanyi Lyu</span><span data-en=" (First Author), co-authors anonymized for double-blind review" data-zh="（第一作者），其余作者因双盲审稿暂匿名"> (First Author), co-authors anonymized for double-blind review</span>
-          </p>
-          <p class="pub__venue"
-             data-en="Manuscript Under Double-Blind Review · Title &amp; Details Anonymized"
-             data-zh="双盲审稿中 · 论文标题与细节已做匿名处理">
-            Manuscript Under Double-Blind Review · Title &amp; Details Anonymized
-          </p>
-          <p class="pub__desc"
-             data-en="An empirical investigation into how fine-tuning distinct base language models on outputs from common teacher models affects open-ended response distributions. Using controlled cross-family experiments, style-neutralized comparisons, and human evaluation, we examine whether distillation primarily transfers surface style or deeper conceptual framing, and how data scaling, teacher mixing, and subsequent human-data tuning shape cross-model diversity."
-             data-zh="围绕不同底座大语言模型在共同教师模型输出上进行微调的现象展开实证研究。通过跨模型家族的受控实验、去风格化对比与人工评估，系统探究知识蒸馏所迁移的究竟是表层表达风格还是更深层的内容构想框架，并进一步分析数据规模、多教师混合以及后续人类数据微调对模型输出多样性的影响。">
-            An empirical investigation into how fine-tuning distinct base language models on outputs from common teacher models affects open-ended response distributions. Using controlled cross-family experiments, style-neutralized comparisons, and human evaluation, we examine whether distillation primarily transfers surface style or deeper conceptual framing, and how data scaling, teacher mixing, and subsequent human-data tuning shape cross-model diversity.
-          </p>
-          <div class="pub__links">
-            <span class="pub__link pub__link--static"
-                  data-en="Anonymous Submission · Preprint &amp; Code Pending"
-                  data-zh="匿名审稿中 · 论文与代码录用后公开">
-              Anonymous Submission · Preprint &amp; Code Pending
-            </span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Paper 2: Columbia University (Public arXiv Preprint) -->
-      <article class="pub__item">
-        <div class="pub__meta">
-          <span class="pub__num">02</span>
           <span class="pub__date" data-en="NOV 2026" data-zh="2026 年 11 月">NOV 2026</span>
           <span class="pub__affil" data-en="Columbia University" data-zh="哥伦比亚大学">Columbia University</span>
         </div>
@@ -299,10 +263,10 @@
         </div>
       </article>
 
-      <!-- Paper 3: HKUST Summer Research -->
+      <!-- Paper 2: HKUST Summer Research -->
       <article class="pub__item">
         <div class="pub__meta">
-          <span class="pub__num">03</span>
+          <span class="pub__num">02</span>
           <span class="pub__date" data-en="APR 2026" data-zh="2026 年 4 月">APR 2026</span>
           <span class="pub__affil" data-en="HKUST Summer Research" data-zh="香港科技大学暑期科研">HKUST Summer Research</span>
         </div>
